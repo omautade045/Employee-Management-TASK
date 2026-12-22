@@ -182,6 +182,8 @@ public class EmployeeConnection {
 			
 		}catch (SQLException e) {
 			System.out.println(e);
+		}finally {
+			closeconnection();
 		}
 	}
 }
